@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T19:53:05.130Z",
+    "generatedAt": "2026-12-04T14:03:43.609Z",
     "totalChecked": 2,
     "healthyCount": 2,
     "unhealthyCount": 0
@@ -12,9 +12,9 @@
       "url": "https://github.com/noaman024/campuspulse",
       "status": 200,
       "statusText": "OK",
-      "responseTimeMs": 685,
+      "responseTimeMs": 905,
       "isHealthy": true,
-      "timestamp": "2026-12-03T19:53:04.444Z",
+      "timestamp": "2026-12-04T14:03:42.704Z",
       "error": null
     },
     {
@@ -23,9 +23,9 @@
       "url": "https://github.com/noaman024/mj-assistant",
       "status": 200,
       "statusText": "OK",
-      "responseTimeMs": 660,
+      "responseTimeMs": 642,
       "isHealthy": true,
-      "timestamp": "2026-12-03T19:53:04.470Z",
+      "timestamp": "2026-12-04T14:03:42.827Z",
       "error": null
     }
   ]
