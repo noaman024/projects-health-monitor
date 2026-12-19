@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T22:21:13.809Z",
+    "generatedAt": "2026-12-19T10:57:14.367Z",
     "totalChecked": 2,
-    "healthyCount": 1,
-    "unhealthyCount": 1
+    "healthyCount": 2,
+    "unhealthyCount": 0
   },
   "results": [
     {
@@ -12,21 +12,21 @@
       "url": "https://github.com/noaman024/campuspulse",
       "status": 200,
       "statusText": "OK",
-      "responseTimeMs": 1015,
+      "responseTimeMs": 783,
       "isHealthy": true,
-      "timestamp": "2026-12-18T22:21:03.770Z",
+      "timestamp": "2026-12-19T10:57:13.583Z",
       "error": null
     },
     {
       "name": "MJ Assistant",
       "type": "repo",
       "url": "https://github.com/noaman024/mj-assistant",
-      "status": 408,
-      "statusText": "Request Timeout",
-      "responseTimeMs": 10001,
-      "isHealthy": false,
-      "timestamp": "2026-12-18T22:21:03.808Z",
-      "error": "The operation was aborted due to timeout"
+      "status": 200,
+      "statusText": "OK",
+      "responseTimeMs": 558,
+      "isHealthy": true,
+      "timestamp": "2026-12-19T10:57:13.709Z",
+      "error": null
     }
   ]
 }
